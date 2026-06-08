@@ -5,6 +5,10 @@
   "license": "MIT",
   "author": "mzxrai",
   "homepage": "https://github.com/mzxrai/mcp-webresearch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mzxrai/mcp-webresearch.git"
+  },
   "bugs": "https://github.com/mzxrai/mcp-webresearch/issues",
   "type": "module",
   "bin": {
